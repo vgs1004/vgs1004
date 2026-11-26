@@ -36,7 +36,7 @@ Daily operational reporting from ERP data, covering 500+ reverse-pickup shipment
 | [RAID Log and Portfolio Review Tracker](https://github.com/vgs1004/raid-log-portfolio-review-tracker) | 55 risks, actions, issues and decisions with a high-impact open view for monthly reviews | Excel |
 | [SLA and Support Ticket Tracker](https://github.com/vgs1004/sla-support-ticket-tracker) | 180 tickets across P1 to P4 and L1 to L3 with SLA breach calculation | Excel |
 | [Shipment Ageing Report Automation](https://github.com/vgs1004/MyProjects/tree/main/Shipment%20Ageing%20Report%20Automation%20%28Excel%2C%20VBA%29) | One-click macro that turns a 180,000-line supply chain export into an ageing report, KPI dashboard and regional email drafts | Excel, VBA |
-| [Handwritten Notes Maker](https://github.com/vgs1004/MyProjects/tree/main/Handwritten%20Notes%20Maker%20%28Python%29) | Two ways to make AI study notes: one long prompt vs a Python notebook where Claude writes only the content | Python, Claude |
+| [Handwritten Notes Maker](https://github.com/vgs1004/MyProjects/tree/main/Learning%20Logs/01%20Handwritten%20Notes%20Maker%20%28Python%29) | Two ways to make AI study notes: one long prompt vs a Python notebook where Claude writes only the content | Python, Claude |
 | [Python and ML projects](https://github.com/vgs1004/MyProjects) | Capital gains tax pipeline, text classification, discrete choice models and regression notebooks | Python, scikit-learn, Streamlit |
 
 All project data is synthetic or public. The full index is in [MyProjects](https://github.com/vgs1004/MyProjects).
