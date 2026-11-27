@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/vgs1004/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-5371D1?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" /></a>
   <img alt="Based in Aachen, Germany" src="https://img.shields.io/badge/Aachen,_Germany-E88F30?style=for-the-badge&logo=googlemaps&logoColor=3A1E4A" />
+  <a href="https://vgs1004.github.io"><img alt="Portfolio website" src="https://img.shields.io/badge/Portfolio-3A1E4A?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" /></a>
   <img alt="Open to BA, PMO and Data roles" src="https://img.shields.io/badge/Open_to_BA_%7C_PMO_%7C_Data_roles-E0527F?style=for-the-badge&logoColor=FFFFFF" />
 </p>
 
@@ -31,12 +32,12 @@ Daily operational reporting from ERP data, covering 500+ reverse-pickup shipment
 
 | Project | What it is | Built with |
 |---|---|---|
-| [E-Commerce Supply, Partner and Pricing Analytics](https://github.com/vgs1004/ecommerce-supply-partner-pricing-analytics) | Raw, cleaned and gold SQL pipeline on about 100k Olist orders, with a Tableau dashboard on partner performance and pricing | Databricks SQL, Tableau |
-| [Project Financial and Portfolio Tracker](https://github.com/vgs1004/project-financial-portfolio-tracker) | 14 projects with budget vs actual, RAG status, utilisation and a PivotTable dashboard | Excel |
-| [RAID Log and Portfolio Review Tracker](https://github.com/vgs1004/raid-log-portfolio-review-tracker) | 55 risks, actions, issues and decisions with a high-impact open view for monthly reviews | Excel |
-| [SLA and Support Ticket Tracker](https://github.com/vgs1004/sla-support-ticket-tracker) | 180 tickets across P1 to P4 and L1 to L3 with SLA breach calculation | Excel |
+| [E-Commerce Supply, Partner and Pricing Analytics](https://github.com/vgs1004/MyProjects/tree/main/E-Commerce%20Pricing%20and%20Partner%20Analytics%20%28SQL%2C%20Tableau%29) | Raw, cleaned and gold SQL pipeline on about 100k Olist orders, with a Tableau dashboard on partner performance and pricing | Databricks SQL, Tableau |
+| [Project Financial and Portfolio Tracker](https://github.com/vgs1004/MyProjects/tree/main/Project%20Financial%20and%20Portfolio%20Tracker%20%28Excel%29) | 14 projects with budget vs actual, RAG status, utilisation and a PivotTable dashboard | Excel |
+| [RAID Log and Portfolio Review Tracker](https://github.com/vgs1004/MyProjects/tree/main/RAID%20Log%20and%20Portfolio%20Review%20Tracker%20%28Excel%29) | 55 risks, actions, issues and decisions with a high-impact open view for monthly reviews | Excel |
+| [SLA and Support Ticket Tracker](https://github.com/vgs1004/MyProjects/tree/main/SLA%20and%20Support%20Ticket%20Tracker%20%28Excel%29) | 180 tickets across P1 to P4 and L1 to L3 with SLA breach calculation | Excel |
 | [Shipment Ageing Report Automation](https://github.com/vgs1004/MyProjects/tree/main/Shipment%20Ageing%20Report%20Automation%20%28Excel%2C%20VBA%29) | One-click macro that turns a 180,000-line supply chain export into an ageing report, KPI dashboard and regional email drafts | Excel, VBA |
-| [Handwritten Notes Maker](https://github.com/vgs1004/MyProjects/tree/main/Learning%20Logs/01%20Handwritten%20Notes%20Maker%20%28Python%29) | Two ways to make AI study notes: one long prompt vs a Python notebook where Claude writes only the content | Python, Claude |
+| [Learning Logs](https://github.com/vgs1004/MyProjects/tree/main/Learning%20Logs) | Weekly experiments with AI in BA and data work: my idea, AI's first draft, and how I checked it. #1: two ways to make AI study notes | Python, SQL, Excel, Claude |
 | [Python and ML projects](https://github.com/vgs1004/MyProjects) | Capital gains tax pipeline, text classification, discrete choice models and regression notebooks | Python, scikit-learn, Streamlit |
 
 All project data is synthetic or public. The full index is in [MyProjects](https://github.com/vgs1004/MyProjects).
